@@ -1,0 +1,3 @@
+Flag glyph artwork from Noto Emoji (https://github.com/googlefonts/noto-emoji).
+Copyright 2013–2017 Google Inc. and Arjen Nienhuis. Cropped to remove transparent glyph padding.
+Artwork distributed under Apache License 2.0; see LICENSE.txt.
